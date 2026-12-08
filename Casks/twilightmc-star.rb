@@ -1,6 +1,6 @@
 cask "twilightmc-star" do
-  version "0.8.0b5"
-  sha256 "<SHA256_CỦA_FILE_MACOS_ZIP_HOAC_DMG>"
+  version "0.8.0b4"
+  sha256 "0359b3bb1fa1e79df3f972bca530d9370cb9cb030a10aaeb27ad9a419266f8be"
 
   url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v#{version}/twilight-v#{version}-macos-aarch64.zip",
       verified: "github.com/BlackCatOfficialytb/TwilightMC-OSS/"
@@ -8,7 +8,6 @@ cask "twilightmc-star" do
   desc "Ultra-fast, zero-bloat Rust + Tauri v2 Minecraft launcher & client"
   homepage "https://github.com/BlackCatOfficialytb/TwilightMC-OSS"
 
-  # Cài app vào /Applications
   app "TwilightMC.app"
   binary "#{appdir}/TwilightMC.app/Contents/MacOS/twilight", target: "twilight"
 
