@@ -1,35 +1,30 @@
 class TwilightmcStar < Formula
-  desc "Ultra-fast, zero-bloat Rust + Tauri v2 Minecraft launcher & client (Star Beta)"
+  desc "Clean-room Rust Minecraft launcher and server manager"
   homepage "https://github.com/BlackCatOfficialytb/TwilightMC-OSS"
-  version "0.8.0b4"
+  version "0.8.0b5"
   license "AGPL-3.0-or-later"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v#{version}/twilight-v#{version}-macos-aarch64.zip"
-      sha256 "0359b3bb1fa1e79df3f972bca530d9370cb9cb030a10aaeb27ad9a419266f8be"
+    on_arm do
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0b5/twilight-v0.8.0b5-macos-aarch64.zip"
+      sha256 "8761968ad6da97e5db1503fd10b7789d417a1390b0fa6ac9b83d5ecd0f665b38"
     end
   end
 
   on_linux do
-    if Hardware::CPU.intel?
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v#{version}/twilight-v#{version}-linux-gcc-x86_64.tar.zst"
-      sha256 "08092ec06f69ffc81a2f9168923a1a9e557262c8a14c62bf6a529a671391eef5"
+    on_intel do
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0b5/twilight-v0.8.0b5-linux-gcc-x86_64.tar.zst"
+      sha256 "44bee8b035d40568868d5d8420bc09cd1f27538c54f34c5db63a8bc84166cd8e"
     end
-    if Hardware::CPU.arm?
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v#{version}/twilight-v#{version}-linux-aarch64.tar.zst"
-      sha256 "3b9a76bc06a4b1bbdcdafe6983935623089ce2152bf33d65057bfeff5ba3243f"
+    on_arm do
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0b5/twilight-v0.8.0b5-linux-aarch64.tar.zst"
+      sha256 "ea27015393f364c62ce10db5041de2337b21f0b5e35fe5e2323cede7ac14104c"
     end
   end
 
   def install
-    if OS.mac?
-      bin.install "TwilightMC.app/Contents/MacOS/twilight"
-      bin.install "TwilightMC.app/Contents/MacOS/twilight-ui"
-    else
-      bin.install "twilight"
-      bin.install "twilight-ui"
-    end
+    bin.install Dir["*/twilight"].first
+    bin.install Dir["*/twilight-ui"].first
   end
 
   test do
