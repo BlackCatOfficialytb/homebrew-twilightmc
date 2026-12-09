@@ -1,19 +1,29 @@
 cask "twilightmc-star" do
-  version "0.8.0b4"
-  sha256 "0359b3bb1fa1e79df3f972bca530d9370cb9cb030a10aaeb27ad9a419266f8be"
+  version "0.8.0b5"
+  sha256 "4df4d1f0b12c3202def8ce0592373b1348beeadfd83cb439bed3f0a1dc29061e"
 
-  url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v#{version}/twilight-v#{version}-macos-aarch64.zip",
+  url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0b5/twilight-v0.8.0b5-macos-aarch64.dmg",
       verified: "github.com/BlackCatOfficialytb/TwilightMC-OSS/"
   name "TwilightMC Star"
-  desc "Ultra-fast, zero-bloat Rust + Tauri v2 Minecraft launcher & client"
+  desc "Clean-room Rust Minecraft launcher and server manager"
   homepage "https://github.com/BlackCatOfficialytb/TwilightMC-OSS"
+  license "AGPL-3.0-or-later"
 
   app "TwilightMC.app"
-  binary "#{appdir}/TwilightMC.app/Contents/MacOS/twilight", target: "twilight"
+  binary "#{appdir}/TwilightMC.app/Contents/MacOS/twilight-ui", target: "twilightmc"
+
+  caveats <<~EOS
+    TwilightMC is unsigned and not notarized. If macOS refuses to open it,
+    clear the quarantine flag once:
+      xattr -cr /Applications/TwilightMC.app
+    This build targets Apple Silicon (arm64) only.
+  EOS
 
   zap trash: [
     "~/Library/Application Support/io.github.blackcatofficialytb.twilightmc",
-    "~/Library/Saved Application State/io.github.blackcatofficialytb.twilightmc.savedState",
+    "~/Library/Caches/io.github.blackcatofficialytb.twilightmc",
     "~/Library/Preferences/io.github.blackcatofficialytb.twilightmc.plist",
+    "~/Library/Saved Application State/io.github.blackcatofficialytb.twilightmc.savedState",
+    "~/Library/WebKit/io.github.blackcatofficialytb.twilightmc",
   ]
 end
