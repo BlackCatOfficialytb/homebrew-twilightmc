@@ -1,24 +1,24 @@
 class TwilightmcStar < Formula
   desc "Clean-room Rust Minecraft launcher and server manager"
   homepage "https://github.com/BlackCatOfficialytb/TwilightMC-OSS"
-  version "0.8.0pre1"
+  version "0.8.0pre2"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre1/twilight-v0.8.0pre1-macos-aarch64.zip"
-      sha256 "8774b8d54812fbc2794c405aecacf8c5fd551d1bcc2589f021059f9e3f04e87a"
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre2/twilight-v0.8.0pre2-macos-aarch64.zip"
+      sha256 "0453c5df29363ccbcacaceb4b2afe112e3144bbe1fa2134038c66f4c451aa221"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre1/twilight-v0.8.0pre1-linux-gcc-x86_64.tar.zst"
-      sha256 "ab7e8f7c1da335014e6124ffda9acf9ebf2206dea5107e557b8a2da06c471539"
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre2/twilight-v0.8.0pre2-linux-gcc-x86_64.tar.zst"
+      sha256 "6f4406820d3e58845c22a81a3ad33e99ec43cfb0772c414389d61981bd51b937"
     end
     on_arm do
-      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre1/twilight-v0.8.0pre1-linux-aarch64.tar.zst"
-      sha256 "7dc40cc5123dc3550259f21bc51706cb064fe5b914187b7f59a409d1b0cea12c"
+      url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.8.0pre2/twilight-v0.8.0pre2-linux-aarch64.tar.zst"
+      sha256 "e2a02d0409a7d8e39ad3a5f36a9d1fc36797fa03825f6c6e34484f61bb15729f"
     end
   end
 
