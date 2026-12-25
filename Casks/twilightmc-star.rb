@@ -1,8 +1,8 @@
 cask "twilightmc-star" do
-  version "0.1.0pre2"
-  sha256 "da20ea20eed756468330201942b551e87d5e7a891971d2edc2b38b56f5212925"
+  version "0.1.0rc1"
+  sha256 "48d2193340407b8e7b9b361cd8942f5f03b8decc7798d507b03e586efe912ab1"
 
-  url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.1.0pre2/twilight-v0.8.0pre2-macos-aarch64.dmg",
+  url "https://github.com/BlackCatOfficialytb/TwilightMC-OSS/releases/download/v0.1.0rc1/twilight-v0.1.0rc1-macos-aarch64.dmg",
       verified: "github.com/BlackCatOfficialytb/TwilightMC-OSS/"
   name "TwilightMC Star"
   desc "Clean-room Rust Minecraft launcher and server manager"
